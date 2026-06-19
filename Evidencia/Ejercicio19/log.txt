@@ -1,0 +1,7 @@
+[2026-06-19 08:50:59] Inicio: Demoblaze cargado
+[2026-06-19 08:51:16] Producto seleccionado: Samsung galaxy s6
+[2026-06-19 08:51:16] Captura antes de la acción
+[2026-06-19 08:51:16] Capturado botón Add to cart (genera la alerta)
+[2026-06-19 08:51:17] Clic realizado en Add to cart
+[2026-06-19 08:51:17] Texto de la alerta capturado: Product added
+[2026-06-19 08:51:18] Estado posterior a la alerta capturado

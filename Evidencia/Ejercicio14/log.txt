@@ -1,0 +1,14 @@
+[2026-06-19 08:25:17] Inicio: pantalla de login de OrangeHRM cargada
+[2026-06-19 08:25:19] Elemento encontrado: logo
+[2026-06-19 08:25:21] Elemento encontrado: campo usuario
+[2026-06-19 08:25:21] Elemento encontrado: campo contraseña
+[2026-06-19 08:25:22] Elemento encontrado: botón login
+[2026-06-19 08:25:23] Elemento encontrado: enlace de recuperación de contraseña
+[2026-06-19 08:25:23] Validación completa: todos los elementos del formulario de login fueron encontrados
+[2026-06-19 08:32:08] Inicio: pantalla de login de OrangeHRM cargada
+[2026-06-19 08:32:10] Elemento encontrado: logo
+[2026-06-19 08:32:10] Elemento encontrado: campo usuario
+[2026-06-19 08:32:10] Elemento encontrado: campo contraseña
+[2026-06-19 08:32:10] Elemento encontrado: botón login
+[2026-06-19 08:32:10] Elemento encontrado: enlace de recuperación de contraseña
+[2026-06-19 08:32:10] Validación completa: todos los elementos del formulario de login fueron encontrados

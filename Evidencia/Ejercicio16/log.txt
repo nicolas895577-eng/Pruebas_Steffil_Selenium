@@ -1,0 +1,13 @@
+[2026-06-19 08:44:30] Tema consultado: 'Software testing'
+[2026-06-19 08:44:34] URL del resultado: https://es.wikipedia.org/wiki/Pruebas_de_software
+[2026-06-19 08:44:34] Título obtenido: Pruebas de software
+[2026-06-19 08:44:34] No se pudo capturar el primer párrafo: no such element: Unable to locate element: {"method":"css selector","selector":"#mw-content-text .mw-parser-output > p:not(.mw-empty-elt)"}
+  (Session info: chrome=149.0.7827.104)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1c7a1834b952aa3ec97688ed47609b08, findElement {using=css selector, value=#mw-content-text .mw-parser-output > p:not(.mw-empty-elt)}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.104, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\NICOLS~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49988}, goog:processID: 4184, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49988/devtoo..., se:cdpVersion: 149.0.7827.104, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c7a1834b952aa3ec97688ed47609b08
+[2026-06-19 08:44:35] Capturada tabla lateral (infobox)

@@ -1,0 +1,9 @@
+[2026-06-19 08:03:07] Inicio del registro: Automation Exercise cargado
+[2026-06-19 08:03:10] Página de registro/login abierta
+[2026-06-19 08:03:10] Dato ingresado -> Nombre: UsuarioPrueba
+[2026-06-19 08:03:10] Dato ingresado -> Correo: prueba_1781874177787@correo.com
+[2026-06-19 08:03:11] Capturado botón signup individual
+[2026-06-19 08:03:15] Formulario de registro detallado cargado
+[2026-06-19 08:03:15] Contraseña ingresada (no se registra por seguridad)
+[2026-06-19 08:03:16] Datos principales del formulario diligenciados
+[2026-06-19 08:03:17] Formulario de registro capturado. Registro iniciado correctamente (no se completa el envío final)

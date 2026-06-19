@@ -1,0 +1,10 @@
+[2026-06-16 16:46:45] Inicio: página principal de Demoblaze cargada
+[2026-06-16 16:46:48] Capturada tarjeta de producto individual
+[2026-06-16 16:46:49] Producto seleccionado: Samsung galaxy s6
+[2026-06-16 16:46:50] Detalle del producto cargado y capturado
+[2026-06-16 16:46:50] Capturado botón Add to cart individual
+[2026-06-16 16:46:51] Producto agregado al carrito. Alerta: Product added
+[2026-06-16 16:46:54] Carrito cargado y capturado
+[2026-06-16 16:46:55] Formulario de orden abierto
+[2026-06-16 16:46:57] Datos de compra ingresados en el formulario
+[2026-06-16 16:46:59] Compra confirmada. Confirmación capturada

@@ -1,0 +1,10 @@
+[2026-06-19 07:48:47] Inicio: página principal de Demoblaze cargada
+[2026-06-19 07:48:48] Capturada opción de menú individual: Home
+[2026-06-19 07:48:49] Clic realizado en menú: Home
+[2026-06-19 07:48:50] Capturada opción de menú individual: Contact
+[2026-06-19 07:48:51] Clic realizado en menú: Contact
+[2026-06-19 07:48:53] Capturada opción de menú individual: About us
+[2026-06-19 07:48:54] Clic realizado en menú: About us
+[2026-06-19 07:48:58] Clic realizado en menú: Cart
+[2026-06-19 07:49:01] Capturada opción de menú individual: Log in
+[2026-06-19 07:49:01] Clic realizado en menú: Log in

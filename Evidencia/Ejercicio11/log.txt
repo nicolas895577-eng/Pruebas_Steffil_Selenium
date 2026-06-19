@@ -1,0 +1,10 @@
+[2026-06-19 08:04:49] Inicio: Demoblaze cargado
+[2026-06-19 08:04:50] Capturado botón Cart individual
+[2026-06-19 08:04:52] Ingreso al carrito sin agregar productos
+[2026-06-19 08:05:07] ERROR: Expected condition failed: waiting for visibility of element found by By.id: tbodyid
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.104, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\NICOLS~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57897}, goog:processID: 13912, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57897/devtoo..., se:cdpVersion: 149.0.7827.104, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: efe21b73c37df0b09e0e393438ee6069

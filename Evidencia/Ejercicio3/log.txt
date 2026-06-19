@@ -1,0 +1,7 @@
+[2026-06-19 07:37:50] Inicio: pantalla de login de OrangeHRM cargada
+[2026-06-19 07:37:52] Capturado campo usuario individual
+[2026-06-19 07:37:52] Capturado campo contraseña individual
+[2026-06-19 07:37:52] Capturado botón login individual
+[2026-06-19 07:37:53] Ingreso de datos: credenciales incorrectas digitadas
+[2026-06-19 07:37:53] Intento de login realizado
+[2026-06-19 07:37:56] Error mostrado: Invalid credentials

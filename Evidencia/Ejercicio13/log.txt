@@ -1,0 +1,4 @@
+[2026-06-19 08:15:16] Inicio: sección Products de Automation Exercise cargada
+[2026-06-19 08:15:18] Capturado campo de búsqueda individual
+[2026-06-19 08:15:18] Búsqueda realizada con término inexistente: 'ProductoXYZ123'
+[2026-06-19 08:15:22] La búsqueda no devolvió coincidencias visibles para 'ProductoXYZ123'

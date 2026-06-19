@@ -1,0 +1,14 @@
+[2026-06-19 08:12:05] Inicio: Demoblaze cargado
+[2026-06-19 08:12:08] Producto agregado al carrito. Alerta: Product added
+[2026-06-19 08:12:11] Carrito capturado
+[2026-06-19 08:12:12] Capturado botón Place Order individual
+[2026-06-19 08:12:13] Formulario de compra abierto (campos vacíos)
+[2026-06-19 08:12:14] Intento de compra con datos incompletos
+[2026-06-19 08:12:14] ERROR: unexpected alert open: {Alert text : Please fill out Name and Creditcard.}
+  (Session info: chrome=149.0.7827.104): Please fill out Name and Creditcard.
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e59024462f2d207a62cb43ef59ed16ca, findElement {using=css selector, value=.sweet-alert, .alert}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.104, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\NICOLS~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53132}, goog:processID: 1716, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53132/devtoo..., se:cdpVersion: 149.0.7827.104, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e59024462f2d207a62cb43ef59ed16ca

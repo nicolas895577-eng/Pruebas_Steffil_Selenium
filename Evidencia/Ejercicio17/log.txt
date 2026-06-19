@@ -1,0 +1,14 @@
+[2026-06-19 08:47:40] Etapa 1: Demoblaze cargado
+[2026-06-19 08:47:40] Evidencia creada (pantalla): Evidencia/Ejercicio17/etapa_inicio_2026-06-19_08-47-40-131.png
+[2026-06-19 08:47:40] Evidencia creada (elemento): Evidencia/Ejercicio17/elem_tarjeta_2026-06-19_08-47-40-319.png
+[2026-06-19 08:47:40] Evidencia creada (elemento): Evidencia/Ejercicio17/elem_categoria_phones_2026-06-19_08-47-40-562.png
+[2026-06-19 08:47:42] Etapa 2: categoría Phones seleccionada
+[2026-06-19 08:47:43] Evidencia creada (pantalla): Evidencia/Ejercicio17/etapa_categoria_2026-06-19_08-47-42-895.png
+[2026-06-19 08:47:45] Etapa 3: detalle del producto 'Samsung galaxy s6'
+[2026-06-19 08:47:45] Evidencia creada (pantalla): Evidencia/Ejercicio17/etapa_detalle_2026-06-19_08-47-45-090.png
+[2026-06-19 08:47:45] Evidencia creada (elemento): Evidencia/Ejercicio17/elem_nombre_producto_2026-06-19_08-47-45-263.png
+[2026-06-19 08:47:45] Evidencia creada (elemento): Evidencia/Ejercicio17/elem_boton_add_2026-06-19_08-47-45-375.png
+[2026-06-19 08:47:46] Etapa 4: producto agregado. Alerta: Product added
+[2026-06-19 08:47:49] Etapa 5: carrito mostrado
+[2026-06-19 08:47:49] Evidencia creada (pantalla): Evidencia/Ejercicio17/etapa_carrito_2026-06-19_08-47-49-200.png
+[2026-06-19 08:47:49] Evidencia creada (elemento): Evidencia/Ejercicio17/elem_total_2026-06-19_08-47-49-347.png

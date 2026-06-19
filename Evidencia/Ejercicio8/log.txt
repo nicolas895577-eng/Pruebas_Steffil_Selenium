@@ -1,0 +1,5 @@
+[2026-06-19 07:52:52] Inicio: Demoblaze cargado
+[2026-06-19 07:52:53] Capturado enlace de categoría individual: Phones
+[2026-06-19 07:52:53] Categoría seleccionada: Phones
+[2026-06-19 07:52:55] Cantidad de productos visibles en la categoría 'Phones': 7
+[2026-06-19 07:52:56] Capturada tarjeta de producto individual

@@ -1,0 +1,6 @@
+[2026-06-18 11:00:37] Inicio: página principal de Wikipedia cargada. URL: https://es.wikipedia.org/wiki/Wikipedia:Portada
+[2026-06-18 11:00:38] Capturada barra de búsqueda individual
+[2026-06-18 11:00:39] Palabra buscada: 'Selenium'
+[2026-06-18 11:00:40] Capturado botón de búsqueda individual
+[2026-06-18 11:00:43] URL cargada del resultado: https://es.wikipedia.org/wiki/Selenium
+[2026-06-18 11:00:43] Resultado encontrado. Título del artículo: Selenium

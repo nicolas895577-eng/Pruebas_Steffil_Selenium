@@ -1,0 +1,7 @@
+[2026-06-16 16:52:30] Inicio: Automation Exercise cargado
+[2026-06-16 16:52:43] Sección Products abierta y capturada
+[2026-06-16 16:52:44] Capturado campo de búsqueda individual
+[2026-06-16 16:52:45] Capturado botón buscar individual
+[2026-06-16 16:52:45] Búsqueda realizada: 'dress'
+[2026-06-16 16:53:39] Resultados encontrados: 9 producto(s)
+[2026-06-16 16:53:39] Capturada tarjeta de producto encontrado

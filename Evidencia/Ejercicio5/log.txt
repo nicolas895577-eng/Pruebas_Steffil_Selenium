@@ -1,0 +1,7 @@
+[2026-06-19 07:40:59] Inicio: Demoblaze cargado
+[2026-06-19 07:41:08] Producto agregado: Samsung galaxy s6
+[2026-06-19 07:41:09] Alerta confirmación: Product added
+[2026-06-19 07:41:13] Producto agregado: Nokia lumia 1520
+[2026-06-19 07:41:14] Alerta confirmación: Product added
+[2026-06-19 07:41:18] Carrito con ambos productos capturado
+[2026-06-19 07:41:18] Total del carrito: 1180
